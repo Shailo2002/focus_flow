@@ -1,0 +1,5 @@
+{
+  "name": "FocusFlow Dashboard",
+  "description": "A single-page productivity dashboard featuring a habit tracker with analytics, Pomodoro timer, deadline countdowns, and GitHub contribution visualization.",
+  "requestFramePermissions": []
+}
