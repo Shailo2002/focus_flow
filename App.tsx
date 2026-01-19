@@ -5,7 +5,6 @@ import { GoalTracker } from './components/GoalTracker';
 import { Pomodoro } from './components/Pomodoro';
 import { GitHubWidget } from './components/GitHubWidget';
 import { LayoutDashboard, Loader2 } from 'lucide-react';
-import FocusTimer from './components/FocusTimer';
 
 const App: React.FC = () => {
   const { 
@@ -82,11 +81,6 @@ const App: React.FC = () => {
         {/* Row 3: GitHub Graph */}
         <section>
           <GitHubWidget />
-        </section>
-
-        {/* Row 4: Focus Timer */}
-        <section>
-          <FocusTimer />
         </section>
 
         {/* Footer */}
